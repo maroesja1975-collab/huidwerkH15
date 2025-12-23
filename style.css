@@ -1,0 +1,128 @@
+/* ALGEMEEN */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #dfe6ef; /* achtergrondkleur hele pagina */
+}
+
+/* GECENTREERDE PAGINA-ELEMENTEN */
+header,
+main,
+footer {
+    max-width: 1000px;
+    margin: 0 auto;              /* horizontaal centreren */
+    padding: 20px;               /* minimaal 5px padding */
+    background-color: white;     /* andere kleur dan body */
+}
+
+/* HEADER */
+header {
+    background-color: #4a6fa5;
+}
+
+/* MENU */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    background-color: #355f8c;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+nav ul li a:hover {
+    background-color: #1f3f66;
+}
+
+/* MAIN CONTENT */
+main {
+    margin-top: 20px;
+    margin-bottom: 80px; /* ruimte voor vaste footer */
+}
+
+/* AFBEELDING */
+main img {
+    width: 200px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* TABEL (CV) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #e6ecf3;
+}
+
+/* FORMULIER */
+form {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input,
+textarea,
+button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #4a6fa5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1f3f66;
+}
+
+button:active {
+    background-color: #355f8c;
+    border-radius: 20px;
+    box-shadow: inset 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+/* FOOTER */
+footer {
+    background-color: #4a6fa5;
+    color: white;
+    text-align: center;
+}
